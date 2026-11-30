@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASTRAN-X | Explore Beyond</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#home" class="logo">ASTRAN<span>-X</span> 🚀</a>
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#lessons">LESSONS</a>
+        <a href="#simulation">SIMULATOR</a>
+        <a href="#gallery">GALLERY</a>
+        <a href="#about">ABOUT</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow">SPACE SCIENCE • INNOVATION • DISCOVERY</p>
+        <h1>EXPLORE<br>BEYOND <span>THE LIMITS.</span></h1>
+        <p class="hero-description">
+            Discover rocket science, explore the universe
+            and learn about the technology taking humanity beyond Earth.
+        </p>
+        <a href="#lessons" class="main-button">START EXPLORING →</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="./space-gallery.png" alt="ASTRAN-X rocket">
+    </div>
+
+    <div class="hero-bottom">REACHING FOR THE STARS — ASTRAN-X</div>
+</section>
+
+<section class="section" id="lessons">
+    <p class="eyebrow">LEARN SOMETHING NEW</p>
+    <h2>ROCKET SCIENCE <span>ACADEMY</span></h2>
+    <p class="section-intro">
+        Explore the science and technology behind space exploration.
+    </p>
+
+    <div class="cards">
+        <article class="card">
+            <span class="card-number">01 / PHYSICS</span>
+            <div class="card-icon">⚛️</div>
+            <h3>Rocket Physics</h3>
+            <p>Discover Newton's laws of motion and how they explain rocket movement.</p>
+        </article>
+
+        <article class="card">
+            <span class="card-number">02 / ENGINES</span>
+            <div class="card-icon">🔥</div>
+            <h3>Propulsion Science</h3>
+            <p>Learn the basic science behind rocket engines and thrust.</p>
+        </article>
+
+        <article class="card">
+            <span class="card-number">03 / ORBITS</span>
+            <div class="card-icon">🌍</div>
+            <h3>Orbital Mechanics</h3>
+            <p>Understand gravity, satellites and the motion of objects in orbit.</p>
+        </article>
+
+        <article class="card">
+            <span class="card-number">04 / TECHNOLOGY</span>
+            <div class="card-icon">🛰️</div>
+            <h3>Space Technology</h3>
+            <p>Explore spacecraft, satellites and modern space technology.</p>
+        </article>
+    </div>
+</section>
+
+<section class="sim-section" id="simulation">
+    <p class="eyebrow">INTERACTIVE LEARNING</p>
+    <h2>ROCKET MOTION <span>SIMULATOR</span></h2>
+    <p class="section-intro">
+        Experiment with thrust and mass to understand vertical acceleration.
+    </p>
+
+    <div class="simulator">
+        <div class="sim-heading">
+            <span>MISSION CONTROL</span>
+            <span class="live-dot">● SIMULATION</span>
+        </div>
+
+        <label for="thrust">THRUST (NEWTONS)</label>
+        <input type="range" id="thrust" min="0" max="30000" value="15000">
+        <p class="value" id="thrustValue">15,000 N</p>
+
+        <label for="mass">ROCKET MASS (KG)</label>
+        <input type="range" id="mass" min="500" max="3000" value="1500">
+        <p class="value" id="massValue">1,500 kg</p>
+
+        <div class="result">
+            <p>VERTICAL ACCELERATION</p>
+            <h3 id="acceleration">0.19 m/s²</h3>
+            <p id="message">Ready for simulation.</p>
+        </div>
+
+        <button id="calculate">CALCULATE ACCELERATION →</button>
+        <p class="sim-note">
+            Educational simplified model: acceleration = thrust / mass − gravity.
+        </p>
+    </div>
+</section>
+
+<section class="section gallery-section" id="gallery">
+    <p class="eyebrow">EXPLORE THE UNIVERSE</p>
+    <h2>ASTRAN-X <span>GALLERY</span></h2>
+    <div class="gallery-image">
+        <img src="./space-gallery.png" alt="ASTRAN-X space gallery">
+    </div>
+</section>
+
+<section class="about-section" id="about">
+    <p class="eyebrow">OUR VISION</p>
+    <h2>ABOUT <span>ASTRAN-X</span></h2>
+    <p>
+        ASTRAN-X is a space science learning project dedicated
+        to making rocket science, physics and space exploration
+        easier to understand.
+    </p>
+    <p class="about-tagline">EXPLORE. LEARN. DISCOVER.</p>
+</section>
+
+<footer>
+    <a href="#home" class="logo">ASTRAN<span>-X</span> 🚀</a>
+    <p>THE JOURNEY BEYOND EARTH STARTS WITH KNOWLEDGE.</p>
+    <p class="copyright">© 2026 ASTRAN-X. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

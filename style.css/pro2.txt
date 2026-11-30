@@ -1,0 +1,152 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #030712;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #080f20;
+    border-bottom: 1px solid #16456a;
+}
+
+header h2 {
+    color: #20cfff;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: cyan;
+}
+
+.hero {
+    min-height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: radial-gradient(#10385a, #030712 75%);
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 20px;
+}
+
+.hero span {
+    color: #20cfff;
+    text-shadow: 0 0 20px #20cfff;
+}
+
+.hero p {
+    color: #b8cce0;
+    margin: 15px;
+}
+
+.main-button, button {
+    background: #20cfff;
+    color: black;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #20cfff;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card, .simulator {
+    background: #0b192d;
+    border: 1px solid #16456a;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.card h3 {
+    color: #20cfff;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #b8cce0;
+}
+
+.simulator {
+    max-width: 550px;
+    margin: 25px auto;
+}
+
+.simulator label {
+    display: block;
+    margin: 15px;
+    color: cyan;
+}
+
+.simulator input {
+    width: 100%;
+    accent-color: cyan;
+}
+
+.simulator h3 {
+    color: cyan;
+    margin: 20px;
+}
+
+footer {
+    background: #080f20;
+    padding: 30px;
+    text-align: center;
+    color: #20cfff;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}

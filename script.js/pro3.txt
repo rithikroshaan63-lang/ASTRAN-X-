@@ -1,0 +1,16 @@
+const thrustSlider = document.getElementById("thrust");
+const massSlider = document.getElementById("mass");
+const calculateButton = document.getElementById("calculate");
+const result = document.getElementById("result");
+
+if (calculateButton) {
+    calculateButton.addEventListener("click", function () {
+        const thrust = Number(thrustSlider.value);
+        const mass = Number(massSlider.value);
+
+        const acceleration = (thrust / mass) - 9.81;
+
+        result.textContent =
+            "Rocket acceleration: " + acceleration.toFixed(2) + " m/s²";
+    });
+}
